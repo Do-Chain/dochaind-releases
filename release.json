@@ -1,0 +1,29 @@
+{
+  "schema_version": 2,
+  "chain_id": "Do-Chain",
+  "name": "dochaind",
+  "version": "v37-evm-fee",
+  "tag": "v37-evm-fee",
+  "activation_height": 11440922,
+  "release_url": "https://github.com/Do-Chain/dochaind-releases/releases/tag/v37-evm-fee",
+  "source_commit": null,
+  "source_archive_sha256": "e5e960bb5998c640e0dfb1ee46199436df45b99850ad7824614f18d0074ddad8",
+  "build_vcs": false,
+  "binary_url": "https://www.do-chain.com/binaries/v37-evm-fee/dochaind",
+  "binary_sha256": "0a2a41f7f0b6f869aedbd2bbbd3f767647319595c1cb488619ab3dd70a180753",
+  "binaries": {
+    "linux-amd64": {
+      "url": "https://www.do-chain.com/binaries/v37-evm-fee/dochaind",
+      "sha256": "0a2a41f7f0b6f869aedbd2bbbd3f767647319595c1cb488619ab3dd70a180753",
+      "size_bytes": 213228056
+    }
+  },
+  "wasmvm_url": "https://www.do-chain.com/binaries/v37-evm-fee/libwasmvm.x86_64.so",
+  "wasmvm_version": "3.0.8",
+  "wasmvm_sha256": "6d8e14980be78160caa7b4bdbdc913c87db76756b220a29813d43c7b43cbc841",
+  "genesis_url": "https://www.do-chain.com/genesis.json",
+  "genesis_sha256": "2a1263510711d6544488dce4a68c2ee60315df9447ac86a5b46271ad87b949c4",
+  "checksums_url": "https://www.do-chain.com/binaries/v37-evm-fee/SHA256SUMS",
+  "go_version": "go1.27.4",
+  "notes": "Linux x86-64. The daemon requires libwasmvm.x86_64.so. The build disabled VCS stamping. The source digest identifies the archived build inputs. Snapshot downloads and validator setup remain paused."
+}
